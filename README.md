@@ -1,24 +1,47 @@
-# 🗄️ Bases de Datos MySQL - 1º DAM
+<p align="center">
+  <img src="docs/assets/header.svg" alt="MySQL Databases: BD, 1st year of DAM, MySQL" width="100%">
+</p>
 
-Repositorio dedicado a las prácticas, ejercicios, Unidades de Trabajo (UT) y proyectos desarrollados con MySQL dentro del módulo de Bases de Datos de 1º de DAM (Desarrollo de Aplicaciones Multiplataforma).
+<p align="center"><b>Practicals, exercises and projects with MySQL for the Databases module.</b></p>
 
-## 📁 Estructura del Repositorio
+1st year of DAM (Multiplatform Application Development). The repository follows the official work units (UT) and learning blocks.
 
-El contenido se organiza de manera modular por unidades y bloques de aprendizaje oficiales:
-- `ut01-introduccion-a-las-bases-de-datos/` : Conceptos iniciales, arquitectura de sistemas gestores y teoría fundamental de bases de datos.
-- `ut02-diseno-conceptual-y-modelo-relacional/` : Modelado entidad-relación, paso al modelo relacional y normalización de esquemas.
-- `ut03-lenguaje-sql-y-ddl-dml/` : Lenguaje SQL, definición de esquemas (DDL), manipulación de datos (DML) y control de seguridad y roles (DCL).
-- `ut04-consultas-avanzadas-y-vistas/` : Consultas complejas mediante SELECT, funciones agregadas, filtros, ordenación, JOINs multitabla, subconsultas, tablas derivadas y creación de vistas.
-- `ut05-edicion-de-datos-y-transacciones/` : Edición avanzada, control transaccional (BEGIN, COMMIT, ROLLBACK) y gestión de bloqueos concurrentes (FOR UPDATE).
-- `ut06-programacion-de-bases-de-datos/` : Programación procedural en MySQL, creación de procedimientos almacenados, funciones, estructuras de control (IF, CASE, bucles), cursores, gestión de errores y triggers.
-- `examenes-ut05-y-ut06/` : Simulacros de examen integrales y modelos prácticos (reservas de vuelos y butacas, transacciones concurrentes y triggers).
+```text
+   DESIGN          DEFINE          QUERY           CHANGE          PROGRAM
+ +---------+     +---------+     +---------+     +----------+    +------------+
+ | ER and  | --> | DDL and | --> | joins   | --> | commit   | -> | procedures |
+ | normal  |     | DML     |     | views   |     | rollback |    | triggers   |
+ +---------+     +---------+     +---------+     +----------+    +------------+
+```
 
-## 🛠️ Entorno y Tecnologías
+---
 
-- SGBD: MySQL / MySQL Workbench
-- Herramientas de prueba online: SQLiteOnline / DB-Fiddle / OneCompiler
-- Control de Versiones: Git / GitHub / GitHub Desktop
+## Units
 
-## 👨‍💻 Autor
+| Folder | Topics |
+| --- | --- |
+| `ut01-introduccion-a-las-bases-de-datos/` | Core concepts, database management system architecture and database theory |
+| `ut02-diseno-conceptual-y-modelo-relacional/` | Entity-relationship modelling, mapping to the relational model and schema normalisation |
+| `ut03-lenguaje-sql-y-ddl-dml/` | SQL, schema definition (DDL), data manipulation (DML), and security and roles (DCL) |
+| `ut04-consultas-avanzadas-y-vistas/` | Complex `SELECT` queries, aggregate functions, filters, sorting, multi-table joins, subqueries, derived tables and views |
+| `ut05-edicion-de-datos-y-transacciones/` | Advanced editing, transaction control (`BEGIN`, `COMMIT`, `ROLLBACK`) and concurrent locking (`FOR UPDATE`) |
+| `ut06-programacion-de-bases-de-datos/` | Procedural programming in MySQL: stored procedures, functions, control structures (`IF`, `CASE`, loops), cursors, error handling and triggers |
+| `examenes-ut05-y-ut06/` | Integrated mock exams and practical models (flight and seat bookings, concurrent transactions and triggers) |
 
-Autor: José Antonio Pastor Rivera (joseantoniopastorrivera-dev)
+---
+
+## Stack
+
+| Area | Tools |
+| --- | --- |
+| Database system | MySQL, MySQL Workbench |
+| Online testing | SQLiteOnline, DB-Fiddle, OneCompiler |
+| Version control | Git, GitHub, GitHub Desktop |
+
+---
+
+## Maintainer
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
