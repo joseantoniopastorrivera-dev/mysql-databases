@@ -26,7 +26,7 @@ cd mysql-databases
 The scripts target MySQL 8. Open them in MySQL Workbench, or run one from the command line against an existing database:
 
 ```powershell
-cmd /c "mysql -u root -p <database> < ut03-lenguaje-sql-y-ddl-dml\3-2-gestion-de-tablas\actividad2.1.sql"
+cmd /c "mysql -u root -p your_database < ut03-lenguaje-sql-y-ddl-dml\3-2-gestion-de-tablas\actividad2.1.sql"
 ```
 
 Open the `.drawio` diagrams with draw.io (desktop or app.diagrams.net).
