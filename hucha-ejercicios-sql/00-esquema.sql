@@ -1,19 +1,19 @@
 -- Fecha: 21/12/2026
--- Fuente: jadebono/hundred_sql_exercises (MIT), adaptado a un esquema propio.
--- Ejercicio 00. Crea el esquema y los datos de ejemplo de la hucha SQL.
--- Ejecutar: mysql -u root -p < 00-esquema.sql
+-- Source: jadebono/hundred_sql_exercises (MIT), adapted to an original schema.
+-- Exercise 00. Statement: create the sample schema and data used by the set.
+-- Run with: mysql -u root -p < 00-esquema.sql
 DROP DATABASE IF EXISTS hucha_sql;
 CREATE DATABASE hucha_sql CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE hucha_sql;
 
--- Departamentos de la empresa. Un departamento puede no tener empleados.
+-- Departments. A department may have no employees.
 CREATE TABLE departamentos (
   id INT PRIMARY KEY,
   nombre VARCHAR(50) NOT NULL,
   localidad VARCHAR(50) NOT NULL
 );
 
--- Puestos de trabajo con su rango salarial.
+-- Jobs, with their salary range.
 CREATE TABLE trabajos (
   id VARCHAR(10) PRIMARY KEY,
   titulo VARCHAR(50) NOT NULL,
@@ -21,7 +21,7 @@ CREATE TABLE trabajos (
   salario_max DECIMAL(8,2) NOT NULL
 );
 
--- Empleados. jefe_id apunta a otro empleado (relación reflexiva).
+-- Employees. jefe_id points to another employee (self-referencing foreign key).
 CREATE TABLE empleados (
   id INT PRIMARY KEY,
   nombre VARCHAR(50) NOT NULL,
