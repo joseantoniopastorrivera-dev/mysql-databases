@@ -17,7 +17,7 @@ mysql -u root -p < 00-esquema.sql
 Run any exercise against it:
 
 ```bash
-mysql -u root -p hucha_sql < 01-select-todos-los-empleados.sql
+mysql -u root -p hucha_sql < 01-select-all-employees.sql
 ```
 
 ## Contents
